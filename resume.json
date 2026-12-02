@@ -2,11 +2,11 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/schema.json",
   "basics": {
     "name": "Noor AlHussain",
-    "label": "Security Researcher & Software Engineer",
+    "label": "",
     "image": "",
     "email": "noorhack.work@gmail.com",
     "url": "https://noor-alhussain.github.io/Noor-AlHussain/",
-    "summary": "Security researcher and software engineer working across systems-level and web technologies — offensive security research, tool development, kernel/OS internals, compiler construction, and AI systems.",
+    "summary": "The code speaks.",
     "location": {
       "countryCode": "IQ",
       "region": "Republic of Iraq"

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160">
   <metadata>
-  <!-- Easter Egg 1 (Base64): SWYgeW91IGFyZSByZWFkaW5nIHRoaXMsIHlvdSBrbm93IGhvdyB0byBsb29rIGJlbmVhdGggdGhlIHN1cmZhY2UuIFRoYXQgaXMgdGhlIGZpcnN0IHJlcXVpcmVtZW50LiBJZGVudGl0eTogTm9vciBBbEh1c3NhaW4g4oCUIGdpdGh1Yi5jb20vTm9vci1BbEh1c3NhaW4gU3RhY2s6IFNpbGljb24gdG8gQUkuIE5vIGxheWVyIHVudG91Y2hlZC4= -->
+  <!-- Easter Egg 1 (Base64): SWYgeW91IGFyZSByZWFkaW5nIHRoaXMsIHlvdSBrbm93IGhvdyB0byBsb29rIGJlbmVhdGggdGhlIHN1cmZhY2UuIFRoYXQgaXMgdGhlIGZpcnN0IHJlcXVpcmVtZW50LiBJZGVudGl0eTogTm9vciBBbEh1c3NhaW4g4oCUIGdpdGh1Yi5jb20vTm9vci1BbEh1c3NhaW4gVGhlIGNvZGUgc3BlYWtzLg== -->
   <!-- Easter Egg 2 (Hex challenge): Decode this: 4e6f6f7220416c487573736169 6e202d204e6f6f7248 61636b -->
   <!-- Integrity: see assets/integrity-manifest.asc for real, verifiable SHA-256 checksums -->
   <!-- Hint: The answer is in the commit history. -->

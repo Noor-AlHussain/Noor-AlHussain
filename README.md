@@ -1,7 +1,7 @@
 <!--
   ╔══════════════════════════════════════════════════════════════════╗
   ║  NOOR ALHUSSAIN — github.com/Noor-AlHussain                     ║
-  ║  Security Researcher & Software Engineer                         ║
+  ║  The code speaks.                                               ║
   ║  Republic of Iraq                                               ║
   ╠══════════════════════════════════════════════════════════════════╣
   ║  EASTER EGG #1 — Decode: 4e6f6f7220416c487573736169 6e         ║
@@ -20,7 +20,7 @@
 
 <img src="assets/svg/hero/glitch-name.svg" width="900" alt="Noor AlHussain — NoorHack"/>
 
-<img src="assets/svg/hero/hero-tagline.svg" width="900" alt="Rotating Roles"/>
+<img src="assets/svg/hero/hero-tagline.svg" width="900" alt="The code speaks"/>
 
 <img src="assets/svg/diagrams/matrix-rain.svg" width="900" alt="DNA Matrix Rain"/>
 
@@ -39,11 +39,6 @@
 <img src="assets/svg/diagrams/dna-sequence.svg" width="900" alt="DNA Sequence"/>
 
 <br/>
-
-```
-I operate at every layer of the abstraction stack.
-From transistors to transformers. No layer untouched.
-```
 
 <img src="assets/svg/ui/neon-divider.svg" width="900" alt=""/>
 

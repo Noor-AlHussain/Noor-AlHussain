@@ -1933,3 +1933,20 @@ content is identical in intent and scope to standard university-level security c
 No real process memory is accessed. No machine code is generated or executed. No network
 connections are made from either tool. The timing demo measures its own JavaScript comparison
 functions inside the user's own browser — no server-side state is involved.
+
+---
+
+## Owner decision: no slogan states a specialization (2026-11-30)
+
+The owner asked that no slogan or tagline in the project says what he specializes in, because the code is what speaks. Each place was removed, or replaced with the single line "The code speaks.":
+
+- `README.md`: the role line in the header comment, the alt text of the banner, and the code block that began "I operate at every layer".
+- `assets/svg/hero/hero-tagline.svg`: it cycled six role titles; it is one static line now.
+- `assets/svg/ui/hud-card.svg`: the CLASSIFICATION, SPECIALIZATION and STACK DEPTH rows and the CLEARANCE and STACK items of the ticker are gone; the card has OPERATOR, HANDLE, ORIGIN and PRINCIPLE.
+- `assets/svg/hero/terminal-boot.svg`, `assets/svg/ui/encrypted-bio.svg`, `assets/portal/og-card.svg`: the role titles and the lists of domains.
+- `assets/portal/index.html`: the three meta descriptions and the Konami message (its Stack line and its sentence about a job description).
+- `assets/canvas/hologram-cube/index.html`: the STACK label.
+- `resume.json`: `basics.label` is empty and `basics.summary` is the line.
+- `scripts/encode-easter-eggs.js` and `assets/svg/hero/glitch-name.svg`: the hidden message ended with "Stack: Silicon to AI. No layer untouched."; the encoder says "The code speaks." now, and the Base64 text already injected into the SVG was re-encoded to match.
+
+Left on purpose, because they are data or pictures and not slogans: the skills in `resume.json` and the Skill Universe, the layer-stack and system-map diagrams, and the decorative status lines of the HUD and of the boot log. The GitHub repository description is outside the files; it is changed with `gh repo edit`.

@@ -20,7 +20,7 @@ const MSG_PLAIN = [
   'If you are reading this, you know how to look beneath the surface.',
   'That is the first requirement.',
   'Identity: Noor AlHussain — github.com/Noor-AlHussain',
-  'Stack: Silicon to AI. No layer untouched.',
+  'The code speaks.',
 ].join(' ');
 
 const CHALLENGE = 'Decode this: 4e6f6f7220416c487573736169 6e202d204e6f6f7248 61636b';
