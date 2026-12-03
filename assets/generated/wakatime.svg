@@ -13,89 +13,89 @@
           stroke="rgba(0,255,255,0.07)" stroke-width="1"/>
     <text x="32" y="145.5" text-anchor="end"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgba(0,255,255,0.25)">1.4h</text>
+          fill="rgba(0,255,255,0.25)">1.5h</text>
   
     <line x1="36" y1="105" x2="424" y2="105"
           stroke="rgba(0,255,255,0.07)" stroke-width="1"/>
     <text x="32" y="108" text-anchor="end"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgba(0,255,255,0.25)">2.8h</text>
+          fill="rgba(0,255,255,0.25)">3.0h</text>
   
     <line x1="36" y1="67.5" x2="424" y2="67.5"
           stroke="rgba(0,255,255,0.07)" stroke-width="1"/>
     <text x="32" y="70.5" text-anchor="end"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgba(0,255,255,0.25)">4.2h</text>
+          fill="rgba(0,255,255,0.25)">4.6h</text>
   
     <line x1="36" y1="30" x2="424" y2="30"
           stroke="rgba(0,255,255,0.07)" stroke-width="1"/>
     <text x="32" y="33" text-anchor="end"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgba(0,255,255,0.25)">5.6h</text>
+          fill="rgba(0,255,255,0.25)">6.1h</text>
   
   
-    <rect x="36" y="163.25991235167965" width="48" height="16.74008764832034" rx="2"
-          fill="rgb(0,188,188)" opacity="0.85"/>
+    <rect x="36" y="132.3237636083611" width="48" height="47.67623639163888" rx="2"
+          fill="rgb(0,204,204)" opacity="0.85"/>
     <text x="60" y="192" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgba(232,232,240,0.5)">11-26</text>
-    <text x="60" y="159.25991235167965" text-anchor="middle"
+          fill="rgba(232,232,240,0.5)">11-27</text>
+    <text x="60" y="128.3237636083611" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgb(0,188,188)">0.6h</text>
+          fill="rgb(0,204,204)">1.9h</text>
   
-    <rect x="90" y="154.305979947471" width="48" height="25.69402005252899" rx="2"
-          fill="rgb(0,193,193)" opacity="0.85"/>
+    <rect x="90" y="161.2967573168745" width="48" height="18.703242683125502" rx="2"
+          fill="rgb(0,189,189)" opacity="0.85"/>
     <text x="114" y="192" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgba(232,232,240,0.5)">11-27</text>
-    <text x="114" y="150.305979947471" text-anchor="middle"
+          fill="rgba(232,232,240,0.5)">11-28</text>
+    <text x="114" y="157.2967573168745" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgb(0,193,193)">1.0h</text>
+          fill="rgb(0,189,189)">0.8h</text>
   
-    <rect x="144" y="96.32431868025674" width="48" height="83.67568131974326" rx="2"
-          fill="rgb(0,222,222)" opacity="0.85"/>
+    <rect x="144" y="129.998157087057" width="48" height="50.00184291294301" rx="2"
+          fill="rgb(0,205,205)" opacity="0.85"/>
     <text x="168" y="192" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgba(232,232,240,0.5)">11-28</text>
-    <text x="168" y="92.32431868025674" text-anchor="middle"
+          fill="rgba(232,232,240,0.5)">11-29</text>
+    <text x="168" y="125.998157087057" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgb(0,222,222)">3.1h</text>
+          fill="rgb(0,205,205)">2.0h</text>
   
-    <rect x="198" y="82.8574583640988" width="48" height="97.1425416359012" rx="2"
-          fill="rgb(0,229,229)" opacity="0.85"/>
+    <rect x="198" y="30" width="48" height="150" rx="2"
+          fill="rgb(0,255,255)" opacity="0.85"/>
     <text x="222" y="192" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgba(232,232,240,0.5)">11-29</text>
-    <text x="222" y="78.8574583640988" text-anchor="middle"
+          fill="rgba(232,232,240,0.5)">11-30</text>
+    <text x="222" y="26" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgb(0,229,229)">3.6h</text>
+          fill="rgb(0,255,255)">6.1h</text>
   
-    <rect x="252" y="47.55417651972542" width="48" height="132.44582348027458" rx="2"
-          fill="rgb(0,246,246)" opacity="0.85"/>
+    <rect x="252" y="99.33694711112699" width="48" height="80.66305288887301" rx="2"
+          fill="rgb(0,220,220)" opacity="0.85"/>
     <text x="276" y="192" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgba(232,232,240,0.5)">11-30</text>
-    <text x="276" y="43.55417651972542" text-anchor="middle"
+          fill="rgba(232,232,240,0.5)">12-01</text>
+    <text x="276" y="95.33694711112699" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgb(0,246,246)">4.9h</text>
+          fill="rgb(0,220,220)">3.3h</text>
   
-    <rect x="306" y="30" width="48" height="150" rx="2"
-          fill="rgb(0,255,255)" opacity="0.85"/>
+    <rect x="306" y="36.95145278620842" width="48" height="143.04854721379158" rx="2"
+          fill="rgb(0,252,252)" opacity="0.85"/>
     <text x="330" y="192" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgba(232,232,240,0.5)">12-01</text>
-    <text x="330" y="26" text-anchor="middle"
+          fill="rgba(232,232,240,0.5)">12-02</text>
+    <text x="330" y="32.95145278620842" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgb(0,255,255)">5.6h</text>
+          fill="rgb(0,252,252)">5.8h</text>
   
-    <rect x="360" y="142.18198088222923" width="48" height="37.818019117770774" rx="2"
-          fill="rgb(0,199,199)" opacity="0.85"/>
+    <rect x="360" y="143.70740750260453" width="48" height="36.29259249739547" rx="2"
+          fill="rgb(0,198,198)" opacity="0.85"/>
     <text x="384" y="192" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgba(232,232,240,0.5)">12-02</text>
-    <text x="384" y="138.18198088222923" text-anchor="middle"
+          fill="rgba(232,232,240,0.5)">12-03</text>
+    <text x="384" y="139.70740750260453" text-anchor="middle"
           font-family="'Share Tech Mono','Courier New',Courier,monospace" font-size="8"
-          fill="rgb(0,199,199)">1.4h</text>
+          fill="rgb(0,198,198)">1.5h</text>
   
   <line x1="36" y1="180" x2="424" y2="180"
         stroke="rgba(0,255,255,0.2)" stroke-width="1"/>
