@@ -1950,3 +1950,21 @@ The owner asked that no slogan or tagline in the project says what he specialize
 - `scripts/encode-easter-eggs.js` and `assets/svg/hero/glitch-name.svg`: the hidden message ended with "Stack: Silicon to AI. No layer untouched."; the encoder says "The code speaks." now, and the Base64 text already injected into the SVG was re-encoded to match.
 
 Left on purpose, because they are data or pictures and not slogans: the skills in `resume.json` and the Skill Universe, the layer-stack and system-map diagrams, and the decorative status lines of the HUD and of the boot log. The GitHub repository description is outside the files; it is changed with `gh repo edit`.
+
+---
+
+## Owner decision: no location in the project (2026-12-02)
+
+For privacy, the owner asked that no file says where he is: no country, no time zone, no native language. Removed:
+
+- `README.md`: the "Republic of Iraq" line of the header comment.
+- `assets/svg/ui/hud-card.svg`: the ORIGIN field and its ticker item. The HUD card has OPERATOR, HANDLE and PRINCIPLE now.
+- `assets/svg/hero/terminal-boot.svg`: the `uname -a` line and its output. `assets/svg/ui/encrypted-bio.svg` and `assets/portal/og-card.svg`: the country after the line "The code speaks."
+- `assets/portal/index.html`: the Location line of the Konami message. `assets/canvas/hologram-cube/index.html`: the LOCATION label.
+- `scripts/generate-dashboard.js` and the generated `assets/generated/dashboard.svg`: the LOCATION text of the footer (the handle moved up into its place).
+- `resume.json`: the `location` block and the Arabic entry of `languages`.
+- `.github/dependabot.yml`: the Asia/Baghdad time zone of the three schedules. UTC is the default, and the time became 00:00, the same moment as 03:00 in Baghdad.
+
+The same change removes the HUD ticker item "MODE: OFFENSIVE & DEFENSIVE", which the slogan change of 2026-11-30 had missed.
+
+What the files cannot change: the commit history and the tag v1.0.0 still carry the old text, and the time zone of a commit comes from the machine that makes it (`TZ=UTC bash commit.sh ...` records +0000).

@@ -2,7 +2,6 @@
   ╔══════════════════════════════════════════════════════════════════╗
   ║  NOOR ALHUSSAIN — github.com/Noor-AlHussain                     ║
   ║  The code speaks.                                               ║
-  ║  Republic of Iraq                                               ║
   ╠══════════════════════════════════════════════════════════════════╣
   ║  EASTER EGG #1 — Decode: 4e6f6f7220416c487573736169 6e         ║
   ║  EASTER EGG #2 — SVG metadata: assets/svg/hero/glitch-name.svg  ║

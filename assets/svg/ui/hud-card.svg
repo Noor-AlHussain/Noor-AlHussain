@@ -107,7 +107,6 @@
         <div class="data-zone">
           <div class="field"><span class="fkey">OPERATOR</span><span class="fval cy">Noor AlHussain</span></div>
           <div class="field"><span class="fkey">HANDLE</span><span class="fval">@NoorHack</span></div>
-          <div class="field"><span class="fkey">ORIGIN</span><span class="fval gr">Republic of Iraq</span></div>
           <div class="field"><span class="fkey">PRINCIPLE</span><span class="fval or">The code speaks.</span></div>
         </div>
         <div class="status-zone">
@@ -121,10 +120,6 @@
             <span class="ticker-item">SYS:00</span>
             <span class="ticker-item">|</span>
             <span class="ticker-item">UPTIME: INDEFINITE</span>
-            <span class="ticker-item">|</span>
-            <span class="ticker-item">ORIGIN: REPUBLIC OF IRAQ</span>
-            <span class="ticker-item">|</span>
-            <span class="ticker-item">MODE: OFFENSIVE &#x26; DEFENSIVE</span>
             <span class="ticker-item">|</span>
             <span class="ticker-item">SYS:00</span>
           </div>

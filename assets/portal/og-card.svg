@@ -32,10 +32,6 @@
         font-family="'Share Tech Mono','Courier New',monospace"
         font-size="18" fill="rgba(232,232,240,0.75)" letter-spacing="2">The code speaks.</text>
 
-  <text x="600" y="440" text-anchor="middle"
-        font-family="'Share Tech Mono','Courier New',monospace"
-        font-size="14" fill="rgba(255,102,0,0.8)" letter-spacing="3">Republic of Iraq</text>
-
   <!-- Engine badges -->
   <g font-family="'Share Tech Mono','Courier New',monospace" font-size="11" letter-spacing="1.5">
     <rect x="260" y="480" width="150" height="26" rx="2" fill="none" stroke="rgba(0,255,255,0.3)"/>

@@ -7,10 +7,6 @@
     "email": "noorhack.work@gmail.com",
     "url": "https://noor-alhussain.github.io/Noor-AlHussain/",
     "summary": "The code speaks.",
-    "location": {
-      "countryCode": "IQ",
-      "region": "Republic of Iraq"
-    },
     "profiles": [
       {
         "network": "GitHub",
@@ -63,7 +59,6 @@
     }
   ],
   "languages": [
-    { "language": "Arabic", "fluency": "Native speaker" },
     { "language": "English", "fluency": "Professional working proficiency" }
   ],
   "interests": [

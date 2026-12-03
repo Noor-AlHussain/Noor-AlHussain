@@ -177,10 +177,6 @@ const statusBar=`
   <text x="320" y="${H-10}" font-family="${F}" font-size="8"
         fill="${T.muted}">|</text>
   <text x="336" y="${H-10}" font-family="${F}" font-size="8"
-        fill="${T.muted}" letter-spacing="2">LOCATION: REPUBLIC OF IRAQ</text>
-  <text x="560" y="${H-10}" font-family="${F}" font-size="8"
-        fill="${T.muted}">|</text>
-  <text x="576" y="${H-10}" font-family="${F}" font-size="8"
         fill="${T.muted}" letter-spacing="2">HANDLE: @NOORHACK</text>
   <!-- Online dot -->
   <circle cx="870" cy="${H-13}" r="4" fill="${T.green}">
