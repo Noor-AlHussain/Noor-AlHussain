@@ -83,7 +83,7 @@ jobs:
       # aborted on ERR_MODULE_NOT_FOUND on every run, left its output unset,
       # and the issue step then filed a "research log out of sync" issue each
       # time even though the log was in sync.
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v6
         with:
           node-version: "20"
           cache: "npm"
