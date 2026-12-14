@@ -100,23 +100,28 @@ describe('resume.json', () => {
     expect(resume.$schema).toContain('jsonresume');
   });
 
-  it('has the required top-level JSON Resume sections', () => {
-    for (const key of ['basics', 'work', 'skills', 'projects']) {
-      expect(resume).toHaveProperty(key);
+  it('has a skills section made only of names and keywords', () => {
+    expect(Array.isArray(resume.skills)).toBe(true);
+    expect(resume.skills.length).toBeGreaterThan(0);
+    for (const group of resume.skills) {
+      expect(Object.keys(group).sort()).toEqual(['keywords', 'name']);
+      expect(group.keywords.length).toBeGreaterThan(0);
+      for (const word of group.keywords) expect(typeof word).toBe('string');
     }
   });
 
   it('does not fabricate work history, education, or certificates for a real person', () => {
-    // Intentionally empty arrays — filling these with invented employment
-    // or degrees would be misrepresenting a real, named individual.
-    expect(resume.work).toEqual([]);
-    expect(resume.education).toEqual([]);
-    expect(resume.certificates).toEqual([]);
+    // Absent or empty: filling these with invented employment or degrees
+    // would be misrepresenting a real, named individual.
+    for (const key of ['work', 'volunteer', 'education', 'awards', 'certificates', 'publications']) {
+      expect(resume[key] ?? []).toEqual([]);
+    }
   });
 
-  it('basics.profiles URLs match the ones used throughout README', () => {
-    const urls = resume.basics.profiles.map(p => p.url);
-    expect(urls).toContain('https://github.com/Noor-AlHussain');
+  it('has no personal details and no projects (owner decision: only keywords)', () => {
+    for (const key of ['basics', 'projects', 'languages', 'interests', 'meta']) {
+      expect(resume).not.toHaveProperty(key);
+    }
   });
 });
 

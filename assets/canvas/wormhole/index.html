@@ -81,8 +81,17 @@ vec3 wormhole(vec2 uv, float t){
 
   float twist = ang + t*0.68 + z*PI*3.4;
 
+  // atan() jumps by TAU along the line that runs left of the singularity, and
+  // fbm() does not repeat over that jump, so the ring phase used to snap there.
+  // Near that line, blend with the sample from the other side of the jump. The
+  // weight is 0.5 on the line (both sides meet at the same value) and 0 away
+  // from it (the rest of the picture is unchanged).
+  float seam  = 0.5*(1.0 - smoothstep(0.0, 1.2, PI - abs(ang)));
+  float nRing = mix(fbm(vec2(twist*0.26, z*2.2+t*0.16)),
+                    fbm(vec2((twist - sign(ang)*TAU)*0.26, z*2.2+t*0.16)), seam);
+
   // Rings
-  float rings = abs(sin(z*22.0 - t*3.0 + fbm(vec2(twist*0.26,z*2.2+t*0.16))*3.0));
+  float rings = abs(sin(z*22.0 - t*3.0 + nRing*3.0));
   rings = pow(1.0-rings, 5.0);
 
   // Streaks

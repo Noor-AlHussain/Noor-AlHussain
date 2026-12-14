@@ -88,8 +88,8 @@ Noor-AlHussain/
 │                                      "Final verification round" below)
 ├── SECURITY.md                        Vulnerability disclosure policy
 ├── SETUP.md                           First-time local setup steps
-├── resume.json                        JSON Resume format — work/education/awards
-│                                      intentionally empty, not a fabricated CV
+├── resume.json                        JSON Resume format: skill keywords only,
+│                                      no personal details, no projects
 ├── lighthouserc.json                  Lighthouse CI budget + URL list
 ├── .gitignore
 ├── package.json
@@ -1957,14 +1957,35 @@ Left on purpose, because they are data or pictures and not slogans: the skills i
 
 For privacy, the owner asked that no file says where he is: no country, no time zone, no native language. Removed:
 
-- `README.md`: the "Republic of Iraq" line of the header comment.
+- `README.md`: the country line of the header comment.
 - `assets/svg/ui/hud-card.svg`: the ORIGIN field and its ticker item. The HUD card has OPERATOR, HANDLE and PRINCIPLE now.
 - `assets/svg/hero/terminal-boot.svg`: the `uname -a` line and its output. `assets/svg/ui/encrypted-bio.svg` and `assets/portal/og-card.svg`: the country after the line "The code speaks."
 - `assets/portal/index.html`: the Location line of the Konami message. `assets/canvas/hologram-cube/index.html`: the LOCATION label.
 - `scripts/generate-dashboard.js` and the generated `assets/generated/dashboard.svg`: the LOCATION text of the footer (the handle moved up into its place).
-- `resume.json`: the `location` block and the Arabic entry of `languages`.
-- `.github/dependabot.yml`: the Asia/Baghdad time zone of the three schedules. UTC is the default, and the time became 00:00, the same moment as 03:00 in Baghdad.
+- `resume.json`: the `location` block and the native-language entry of `languages`.
+- `.github/dependabot.yml`: the time zone of the three schedules. UTC is the default, and the time became 00:00, the same moment as the old time.
 
 The same change removes the HUD ticker item "MODE: OFFENSIVE & DEFENSIVE", which the slogan change of 2026-11-30 had missed.
 
 What the files cannot change: the commit history and the tag v1.0.0 still carry the old text, and the time zone of a commit comes from the machine that makes it (`TZ=UTC bash commit.sh ...` records +0000).
+
+---
+
+## Owner decision: resume.json holds only keywords (2026-12-07)
+
+The owner asked to delete the "about me" section of `resume.json` entirely, to leave out any project, and to keep only words, deep ones and not surface ones. Nothing about him is added in place of what was removed. The file is now the schema line and one `skills` section; each group is a name and keywords, with no level and no description.
+
+- Removed: `basics` (name, contact address, site URL, profiles, the summary line), `projects`, `languages`, `interests`, `meta`, and the empty `work`, `volunteer`, `education`, `awards`, `certificates` and `publications` arrays.
+- The keywords name mechanisms (for example "virtual memory and page-table walks" instead of "Linux"), in the same domains the old skills section already covered. Tool and language names were dropped, and no project name appears.
+- `tests/generators.test.js`: the resume tests check that `skills` exists and that every group is only a name and keywords, that the sections above are absent, and that no work history, education or certificate can appear. The suite still has 29 tests.
+- The JSON Resume schema has no required top-level section; the file was validated against it. `assets/integrity-manifest.asc` was regenerated.
+
+---
+
+## Fix: seam in the Void Portal (2026-12-07)
+
+`assets/canvas/wormhole/index.html` drew a hard horizontal line to the left of the singularity (a screenshot from the owner's phone showed it). Cause: `atan()` jumps by 2*PI along that line, and the ring phase used `fbm(twist*0.26, ...)`, which does not repeat over a jump of 0.26*2*PI = 1.63 noise cells, so the rings snapped there. The streaks are not affected: `sin(twist*10.0)` repeats exactly.
+
+Fix: near the line the noise is blended with the sample from the other side of the jump. The weight is 0.5 on the line (both sides meet at the same value) and 0 beyond 1.2 radians from it, so the rest of the picture is unchanged.
+
+Measured (headless Chromium, WebGL2 through SwiftShader, time and mouse pinned, 816x1320): the row-to-row step along the line was 13.15 before against 0.94 or less everywhere else, and after the fix the line is no longer the largest (0.95 or less); 166490 of 1077120 pixels changed, all within 68.5 degrees of the seam direction (the band edge is 68.8 degrees). Not measured: a real GPU.
