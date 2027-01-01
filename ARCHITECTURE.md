@@ -1989,3 +1989,13 @@ The owner asked to delete the "about me" section of `resume.json` entirely, to l
 Fix: near the line the noise is blended with the sample from the other side of the jump. The weight is 0.5 on the line (both sides meet at the same value) and 0 beyond 1.2 radians from it, so the rest of the picture is unchanged.
 
 Measured (headless Chromium, WebGL2 through SwiftShader, time and mouse pinned, 816x1320): the row-to-row step along the line was 13.15 before against 0.94 or less everywhere else, and after the fix the line is no longer the largest (0.95 or less); 166490 of 1077120 pixels changed, all within 68.5 degrees of the seam direction (the band edge is 68.8 degrees). Not measured: a real GPU.
+
+---
+
+## Fix: the portal kept serving its first copy (2027-01-01)
+
+A screenshot from the owner showed a footer button that `main` no longer has. The repository was not the cause: the page in `main` has no such button, and the last upload changed only its five intended files. `assets/portal/sw.js` answered every same-origin request from its cache first, under a cache name that never changed, so a returning visitor kept the first copy it had loaded.
+
+Fix: network first, with the cache used only when the network is unavailable, and a new cache name so the old cache is deleted when the new worker activates.
+
+Reproduced and checked in headless Chromium with a persistent profile: with the old worker, the removed button stayed after the new page was deployed, also after a browser restart. With the new worker the first visit still shows the stale copy, the second shows the current page, a later change shows on its first load, and the page still loads when the server is unreachable. Not checked: the deployed site and a real phone.

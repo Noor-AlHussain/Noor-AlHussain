@@ -1,11 +1,12 @@
 /**
  * sw.js — Service Worker for the NoorHack 3D portal
- * Caches the portal shell so it loads instantly on repeat visits
- * and degrades gracefully offline. Scene subpages are network-first
- * since they pull large CDN dependencies (Babylon.js, OGL).
+ * Network first: every visit gets what is deployed now, and the cache is only
+ * the fallback for when there is no network. It used to be cache first under a
+ * name that never changed, so a returning visitor kept the first copy it ever
+ * loaded, removed links included.
  */
 
-const CACHE_NAME = 'noorhack-portal-v1';
+const CACHE_NAME = 'noorhack-portal-v2';
 const SHELL_ASSETS = [
   './',
   './index.html',
@@ -13,7 +14,8 @@ const SHELL_ASSETS = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(SHELL_ASSETS))
+    caches.open(CACHE_NAME).then((cache) =>
+      cache.addAll(SHELL_ASSETS.map((url) => new Request(url, { cache: 'reload' }))))
   );
   self.skipWaiting();
 });
@@ -30,21 +32,19 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
 
-  // Only handle same-origin requests; let CDN/library requests pass through
-  if (url.origin !== self.location.origin) return;
+  // Only handle same-origin GETs; let CDN/library requests pass through
+  if (url.origin !== self.location.origin || event.request.method !== 'GET') return;
 
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      if (cached) return cached;
-      return fetch(event.request)
-        .then((response) => {
-          if (response.ok && event.request.method === 'GET') {
-            const clone = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          }
-          return response;
-        })
-        .catch(() => cached);
-    })
+    // 'no-cache' asks the server again instead of trusting the HTTP cache.
+    fetch(event.request, { cache: 'no-cache' })
+      .then((response) => {
+        if (response.ok) {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }
+        return response;
+      })
+      .catch(() => caches.match(event.request).then((cached) => cached || Response.error()))
   );
 });
